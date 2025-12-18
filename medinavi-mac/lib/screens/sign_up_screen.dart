@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
-import 'package:medinavi/l10n/app_localizations.dart';
-import 'package:medinavi/services/auth_services.dart';
-import 'package:medinavi/widgets/login_screen_setting.dart';
-import 'package:medinavi/screens/home_screen.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:medinavi_mac/l10n/app_localizations.dart';
+import 'package:medinavi_mac/services/auth_services.dart';
+import 'package:medinavi_mac/widgets/login_screen_setting.dart';
+import 'package:medinavi_mac/screens/home_screen.dart';
 
 class SignUpScreen
     extends StatefulWidget {

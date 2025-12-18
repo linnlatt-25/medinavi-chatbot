@@ -1,19 +1,20 @@
-import 'dart:async';
+﻿import 'dart:async';
 
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
-import 'package:medinavi/l10n/app_localizations.dart';
-import 'package:medinavi/screens/sign_up_screen.dart';
-import 'package:medinavi/screens/startup_screen.dart';
-import 'package:medinavi/screens/home_screen.dart';
+import 'package:medinavi_mac/l10n/app_localizations.dart';
+import 'package:medinavi_mac/screens/sign_up_screen.dart';
+import 'package:medinavi_mac/screens/startup_screen.dart';
+import 'package:medinavi_mac/screens/home_screen.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'firebase_options.dart';
 
 void main() async {
   WidgetsBinding widgetsBinding =
-      WidgetsFlutterBinding.ensureInitialized();
+      WidgetsFlutterBinding
+          .ensureInitialized();
   FlutterNativeSplash.preserve(
     widgetsBinding: widgetsBinding,
   );
@@ -23,7 +24,7 @@ void main() async {
         .currentPlatform,
   );
 
-  // ⚠️ TESTING ONLY - Remove this after testing
+  // 笞・・TESTING ONLY - Remove this after testing
   // This will reset the first-time user experience
   // await _resetFirstTimeUser(); // Commented out for login testing
 
@@ -46,10 +47,9 @@ class MyApp extends StatefulWidget {
     context,
     Locale newLocale,
   ) {
-    _MyAppState? state = context
-        .findAncestorStateOfType<
-          _MyAppState
-        >();
+    _MyAppState? state =
+        context.findAncestorStateOfType<
+            _MyAppState>();
     state?.setLocale(newLocale);
   }
 }
@@ -63,9 +63,17 @@ class _MyAppState extends State<MyApp> {
     _loadSavedLocale();
   }
 
-  Future<void> _loadSavedLocale() async {
-    final prefs = await SharedPreferences.getInstance();
-    final savedLanguage = prefs.getString('selectedLanguage') ?? 'en';
+  Future<void>
+      _loadSavedLocale() async {
+    final prefs =
+        await SharedPreferences
+            .getInstance();
+    final savedLanguage =
+        prefs.getString(
+              'selectedLanguage',
+            ) ??
+            'en';
+    if (!mounted) return;
     setState(() {
       _locale = Locale(savedLanguage);
     });
@@ -76,8 +84,13 @@ class _MyAppState extends State<MyApp> {
       _locale = locale;
     });
     // Save the selected language
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setString('selectedLanguage', locale.languageCode);
+    final prefs =
+        await SharedPreferences
+            .getInstance();
+    await prefs.setString(
+      'selectedLanguage',
+      locale.languageCode,
+    );
   }
 
   @override
@@ -85,23 +98,22 @@ class _MyAppState extends State<MyApp> {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'MediNavi',
-      theme:
-          ThemeData(
-            useMaterial3: true,
-            scaffoldBackgroundColor:
-                Colors.white,
-          ).copyWith(
-            colorScheme:
-                ColorScheme.fromSeed(
-                  seedColor:
-                      const Color.fromARGB(
-                        255,
-                        39,
-                        156,
-                        41,
-                      ),
-                ),
+      theme: ThemeData(
+        useMaterial3: true,
+        scaffoldBackgroundColor:
+            Colors.white,
+      ).copyWith(
+        colorScheme:
+            ColorScheme.fromSeed(
+          seedColor:
+              const Color.fromARGB(
+            255,
+            39,
+            156,
+            41,
           ),
+        ),
+      ),
       locale: _locale,
       supportedLocales: AppLocalizations
           .supportedLocales,
@@ -113,13 +125,13 @@ class _MyAppState extends State<MyApp> {
             .authStateChanges(),
         builder: (context, snapshot) {
           print(
-            '🔍 StreamBuilder state: ${snapshot.connectionState}',
+            '剥 StreamBuilder state: ${snapshot.connectionState}',
           );
           print(
-            '🔍 Has data: ${snapshot.hasData}',
+            '剥 Has data: ${snapshot.hasData}',
           );
           print(
-            '🔍 User: ${snapshot.data?.email}',
+            '剥 User: ${snapshot.data?.email}',
           );
 
           // Loading State - Firebase is still processing
@@ -127,7 +139,7 @@ class _MyAppState extends State<MyApp> {
                   .connectionState ==
               ConnectionState.waiting) {
             print(
-              '⏳ Waiting for Firebase auth...',
+              '竢ｳ Waiting for Firebase auth...',
             );
             return const Scaffold(
               body: Center(
@@ -140,7 +152,7 @@ class _MyAppState extends State<MyApp> {
           // If there is an Error during Firebase connection
           if (snapshot.hasError) {
             print(
-              '❌ Auth error: ${snapshot.error}',
+              '笶・Auth error: ${snapshot.error}',
             );
             return Scaffold(
               body: Center(
@@ -148,9 +160,8 @@ class _MyAppState extends State<MyApp> {
                   'Error: ${snapshot.error}',
                   style:
                       const TextStyle(
-                        color:
-                            Colors.red,
-                      ),
+                    color: Colors.red,
+                  ),
                 ),
               ),
             );
@@ -160,22 +171,23 @@ class _MyAppState extends State<MyApp> {
           if (snapshot.hasData &&
               snapshot.data != null) {
             print(
-              '✅ User logged in! Email: ${snapshot.data!.email}',
+              '笨・User logged in! Email: ${snapshot.data!.email}',
             );
             print(
-              '✅ Navigating to HomeScreen...',
+              '笨・Navigating to HomeScreen...',
             );
             return const HomeScreen();
           }
 
           print(
-            '👤 No user logged in, checking first-time status...',
+            '側 No user logged in, checking first-time status...',
           );
 
           // User is NOT logged in - Check if first time user
           return FutureBuilder<bool>(
             future: _isFirstTimeUser(),
-            builder: (context, futureSnapshot) {
+            builder: (context,
+                futureSnapshot) {
               // Loading while checking first-time status
               if (futureSnapshot
                       .connectionState ==
@@ -191,7 +203,7 @@ class _MyAppState extends State<MyApp> {
 
               final isFirstTime =
                   futureSnapshot.data ??
-                  true;
+                      true;
 
               // First time user - Show StartupScreen (with language selection)
               if (isFirstTime) {
@@ -209,27 +221,28 @@ class _MyAppState extends State<MyApp> {
 
   // Check if this is the first time user is opening the app
   Future<bool>
-  _isFirstTimeUser() async {
+      _isFirstTimeUser() async {
     final prefs =
-        await SharedPreferences.getInstance();
+        await SharedPreferences
+            .getInstance();
     final hasSeenStartup =
         prefs.getBool(
-          'hasSeenStartup',
-        ) ??
-        false;
+              'hasSeenStartup',
+            ) ??
+            false;
     return !hasSeenStartup;
   }
 }
 
-// ⚠️ TESTING FUNCTION - For development only
+// 笞・・TESTING FUNCTION - For development only
 // This resets the first-time user experience
 // ignore: unused_element
 Future<void>
-_resetFirstTimeUser() async {
-  final prefs =
-      await SharedPreferences.getInstance();
+    _resetFirstTimeUser() async {
+  final prefs = await SharedPreferences
+      .getInstance();
   await prefs.remove('hasSeenStartup');
   print(
-    '✅ Reset complete! App will show StartupScreen again.',
+    '笨・Reset complete! App will show StartupScreen again.',
   );
 }

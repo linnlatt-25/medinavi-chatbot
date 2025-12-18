@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
-import 'package:medinavi/l10n/app_localizations.dart';
-import 'package:medinavi/utils/language_selection_utils.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:medinavi_mac/l10n/app_localizations.dart';
+import 'package:medinavi_mac/utils/language_selection_utils.dart';
 
 class LoginScreenSetting extends StatelessWidget {
   const LoginScreenSetting({super.key});

@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
-import 'package:medinavi/l10n/app_localizations.dart';
-import 'package:medinavi/screens/sign_up_screen.dart';
-import 'package:medinavi/utils/language_selection_utils.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:medinavi_mac/l10n/app_localizations.dart';
+import 'package:medinavi_mac/screens/sign_up_screen.dart';
+import 'package:medinavi_mac/utils/language_selection_utils.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class StartupScreen extends StatelessWidget {
@@ -40,7 +40,7 @@ class StartupScreen extends StatelessWidget {
                 children: [
                   SizedBox(
                     width: 220,
-                    child: Text('利用規約。プライバシーポリシーを回答する前にご確認ください'),
+                    child: Text('蛻ｩ逕ｨ隕冗ｴ・ゅ・繝ｩ繧､繝舌す繝ｼ繝昴Μ繧ｷ繝ｼ繧貞屓遲斐☆繧句燕縺ｫ縺皮｢ｺ隱阪￥縺縺輔＞'),
                   ),
                   SizedBox(height: 30),
                   SizedBox(

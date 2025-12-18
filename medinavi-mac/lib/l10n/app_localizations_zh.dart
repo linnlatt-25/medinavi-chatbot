@@ -15,7 +15,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get getStarted => '开始使用';
 
   @override
-  String get chooseLanguage => '请选择语言';
+  String get chooseLanguage => '选择语言';
 
   @override
   String get selectedLanguage => '已选择中文';
@@ -24,44 +24,44 @@ class AppLocalizationsZh extends AppLocalizations {
   String get login => '登录';
 
   @override
-  String loginAs(Object email) {
-    return '已登录为 $email';
+  String loginAs(String email) {
+    return '已登录为$email';
   }
 
   @override
-  String signedUpAs(Object email) {
-    return '已注册为 $email';
+  String signedUpAs(String email) {
+    return '已注册为$email';
   }
 
   @override
-  String get enterEmail => '请输入电子邮件地址';
+  String get enterEmail => '请输入您的电子邮件';
 
   @override
-  String get invalidEmail => '电子邮件格式无效';
+  String get invalidEmail => '无效的电子邮件格式';
 
   @override
-  String get enteredPasswordMessage => '请输入密码';
+  String get enteredPasswordMessage => '输入密码';
 
   @override
-  String get enteredPasswordErrorMessage => '密码至少需要6个字符';
+  String get enteredPasswordErrorMessage => '密码必须至少6个字符';
 
   @override
-  String get confirmPasswordMessage => '请确认密码';
+  String get confirmPasswordMessage => '确认密码';
 
   @override
-  String get confirmPasswordErrorMessage => '密码与确认密码不一致';
+  String get confirmPasswordErrorMessage => '密码和确认密码不匹配';
 
   @override
   String get logOut => '登出';
 
   @override
-  String get signUp => '注册新账户';
+  String get signUp => '注册';
 
   @override
-  String get newSignUp => '还没有账户？注册新账户';
+  String get newSignUp => '还没有账户？注册';
 
   @override
-  String get oldLogin => '已有账户？请登录';
+  String get oldLogin => '已有账户！登录';
 
   @override
   String get emailAddress => '电子邮件地址';
@@ -97,7 +97,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String kmAway(String distance) {
-    return '$distance 公里';
+    return '$distance公里远';
   }
 
   @override
@@ -113,17 +113,17 @@ class AppLocalizationsZh extends AppLocalizations {
   String get call => '拨打电话';
 
   @override
-  String get directions => '获取路线';
+  String get directions => '路线';
 
   @override
   String get address => '地址';
 
   @override
-  String get openNow => '营业中';
+  String get openNow => '现在营业';
 
   @override
   String away(Object distance) {
-    return '$distance 公里外';
+    return '$distance公里远';
   }
 
   @override
@@ -136,28 +136,28 @@ class AppLocalizationsZh extends AppLocalizations {
   String get visitWebsite => '访问网站';
 
   @override
-  String get wheelchairAccessible => '轮椅无障碍';
+  String get wheelchairAccessible => '轮椅可达';
 
   @override
-  String get limitedWheelchairAccess => '有限轮椅无障碍';
+  String get limitedWheelchairAccess => '轮椅有限通行';
 
   @override
-  String get openInGoogleMaps => '在Google地图中打开';
+  String get openInGoogleMaps => '在谷歌地图中打开';
 
   @override
   String get noPhoneAvailable => '此服务没有电话号码';
 
   @override
-  String get invalidPhoneFormat => '电话号码格式无效';
+  String get invalidPhoneFormat => '无效的电话号码格式';
 
   @override
-  String get cannotOpenPhoneDialer => '无法打开电话拨号器';
+  String get cannotOpenPhoneDialer => '无法打开拨号器';
 
   @override
-  String get errorOpeningMaps => '无法打开Google地图';
+  String get errorOpeningMaps => '无法打开谷歌地图';
 
   @override
-  String get categoryGeneralServices => '一般服务';
+  String get categoryGeneralServices => '综合服务';
 
   @override
   String get categorySpecializedServices => '专科服务';
@@ -187,10 +187,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get categoryAlternativeMedicine => '替代医学';
 
   @override
-  String get serviceGeneralMedicine => '全科医学';
+  String get serviceGeneralMedicine => '内科';
 
   @override
-  String get serviceEmergencyCare => '急诊护理';
+  String get serviceEmergencyCare => '急诊医疗';
 
   @override
   String get serviceFamilyMedicine => '家庭医学';
@@ -202,28 +202,28 @@ class AppLocalizationsZh extends AppLocalizations {
   String get serviceHealthCheckups => '健康检查';
 
   @override
-  String get serviceUrgentCare => '紧急护理';
+  String get serviceUrgentCare => '紧急医疗';
 
   @override
-  String get serviceCardiology => '心脏病学';
+  String get serviceCardiology => '心脏科';
 
   @override
   String get serviceDermatology => '皮肤科';
 
   @override
-  String get serviceEndocrinology => '内分泌学';
+  String get serviceEndocrinology => '内分泌科';
 
   @override
-  String get serviceGastroenterology => '胃肠病学';
+  String get serviceGastroenterology => '消化内科';
 
   @override
-  String get serviceHematology => '血液学';
+  String get serviceHematology => '血液科';
 
   @override
-  String get serviceNephrology => '肾脏病学';
+  String get serviceNephrology => '肾脏科';
 
   @override
-  String get serviceNeurology => '神经病学';
+  String get serviceNeurology => '神经科';
 
   @override
   String get serviceObstetricsGynecology => '妇产科';
@@ -238,13 +238,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get servicePediatrics => '儿科';
 
   @override
-  String get servicePsychiatry => '精神病学';
+  String get servicePsychiatry => '精神科';
 
   @override
-  String get serviceRheumatology => '风湿病学';
+  String get serviceRheumatology => '风湿科';
 
   @override
-  String get servicePulmonology => '肺病学';
+  String get servicePulmonology => '呼吸科';
 
   @override
   String get serviceUrology => '泌尿科';
@@ -289,7 +289,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get serviceNeurologicalRehabilitation => '神经康复';
 
   @override
-  String get serviceLaboratoryTests => '实验室检查';
+  String get serviceLaboratoryTests => '实验室检测';
 
   @override
   String get serviceRadiology => '放射科';
@@ -307,7 +307,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get serviceEEG => '脑电图';
 
   @override
-  String get serviceEmergencyRoom => '急诊室';
+  String get serviceEmergencyRoom => '急诊室（ER）';
 
   @override
   String get serviceTraumaCare => '创伤护理';
@@ -316,7 +316,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get serviceICU => '重症监护室（ICU）';
 
   @override
-  String get serviceBurnUnit => '烧伤科';
+  String get serviceBurnUnit => '烧伤病房';
 
   @override
   String get serviceObstetrics => '产科';
@@ -328,7 +328,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get serviceFamilyPlanning => '计划生育';
 
   @override
-  String get serviceBreastHealth => '乳腺健康';
+  String get serviceBreastHealth => '乳房健康';
 
   @override
   String get servicePrescriptionMedications => '处方药';
@@ -343,7 +343,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get servicePharmaceuticalConsultations => '药物咨询';
 
   @override
-  String get serviceCompoundingPharmacy => '配药药房';
+  String get serviceCompoundingPharmacy => '配药房';
 
   @override
   String get serviceHerbalMedicine => '中药';
@@ -385,7 +385,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get selectCity => '选择城市';
 
   @override
-  String get selectWard => '选择地区';
+  String get selectWard => '选择区';
 
   @override
   String get useCurrentLocation => '使用当前位置';
@@ -397,11 +397,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get citiesDistricts => '城市/地区';
 
   @override
-  String get wardsAreas => '地区/区域';
+  String get wardsAreas => '区/地区';
 
   @override
   String allOf(String location) {
-    return '$location的所有地区';
+    return '全部$location';
   }
 
   @override
@@ -411,16 +411,16 @@ class AppLocalizationsZh extends AppLocalizations {
   String get searchEntireCity => '搜索整个城市';
 
   @override
-  String get locationError => '无法获取位置。请启用位置服务并授予权限。';
+  String get locationError => '无法获取位置信息。请启用位置服务并授予权限。';
 
   @override
-  String get selectLocationError => '请选择一个位置或启用位置服务。';
+  String get selectLocationError => '请选择位置或启用位置服务。';
 
   @override
   String get noServicesFound => '未找到服务';
 
   @override
-  String get tryDifferentLocation => '尝试在不同的位置或服务类型中搜索。';
+  String get tryDifferentLocation => '请尝试在不同位置或服务类型中搜索。';
 
   @override
   String get retry => '重试';
@@ -429,208 +429,208 @@ class AppLocalizationsZh extends AppLocalizations {
   String get gettingLocation => '正在获取您的位置...';
 
   @override
-  String get locationNotAvailable => '位置信息不可用';
+  String get locationNotAvailable => '位置不可用';
 
   @override
-  String get pullDownToRefresh => '向下拉以刷新或选择位置以查找附近的医疗服务';
+  String get pullDownToRefresh => '下拉刷新或选择位置以查找附近的医疗服务';
 
   @override
-  String get prefectureTokyo => '东京';
+  String get prefectureTokyo => '东京都';
 
   @override
-  String get prefectureOsaka => '大阪';
+  String get prefectureOsaka => '大阪府';
 
   @override
-  String get prefectureKyoto => '京都';
+  String get prefectureKyoto => '京都府';
 
   @override
   String get prefectureHokkaido => '北海道';
 
   @override
-  String get prefectureFukuoka => '福冈';
+  String get prefectureFukuoka => '福冈县';
 
   @override
-  String get prefectureYokohama => '横滨';
+  String get prefectureYokohama => '横滨市';
 
   @override
-  String get prefectureNagoya => '名古屋';
+  String get prefectureNagoya => '名古屋市';
 
   @override
-  String get prefectureKobe => '神户';
+  String get prefectureKobe => '神户市';
 
   @override
-  String get prefectureHiroshima => '广岛';
+  String get prefectureHiroshima => '广岛县';
 
   @override
-  String get prefectureSendai => '仙台';
+  String get prefectureSendai => '仙台市';
 
   @override
-  String get prefectureChiba => '千叶';
+  String get prefectureChiba => '千叶县';
 
   @override
-  String get prefectureKanagawa => '神奈川';
+  String get prefectureKanagawa => '神奈川县';
 
   @override
-  String get prefectureSaitama => '埼玉';
+  String get prefectureSaitama => '埼玉县';
 
   @override
-  String get prefectureShizuoka => '静冈';
+  String get prefectureShizuoka => '静冈县';
 
   @override
-  String get prefectureAichi => '爱知';
+  String get prefectureAichi => '爱知县';
 
   @override
-  String get prefectureHyogo => '兵库';
+  String get prefectureHyogo => '兵库县';
 
   @override
-  String get prefectureNiigata => '新潟';
+  String get prefectureNiigata => '新潟县';
 
   @override
-  String get prefectureMiyagi => '宫城';
+  String get prefectureMiyagi => '宫城县';
 
   @override
-  String get prefectureNagano => '长野';
+  String get prefectureNagano => '长野县';
 
   @override
-  String get prefectureGifu => '岐阜';
+  String get prefectureGifu => '岐阜县';
 
   @override
-  String get prefectureGunma => '群马';
+  String get prefectureGunma => '群马县';
 
   @override
-  String get prefectureTochigi => '栃木';
+  String get prefectureTochigi => '栃木县';
 
   @override
-  String get prefectureIbaraki => '茨城';
+  String get prefectureIbaraki => '茨城县';
 
   @override
-  String get prefectureOkayama => '冈山';
+  String get prefectureOkayama => '冈山县';
 
   @override
-  String get prefectureKumamoto => '熊本';
+  String get prefectureKumamoto => '熊本县';
 
   @override
-  String get prefectureKagoshima => '鹿儿岛';
+  String get prefectureKagoshima => '鹿儿岛县';
 
   @override
-  String get prefectureOkinawa => '冲绳';
+  String get prefectureOkinawa => '冲绳县';
 
   @override
-  String get prefectureNara => '奈良';
+  String get prefectureNara => '奈良县';
 
   @override
-  String get prefectureShiga => '滋贺';
+  String get prefectureShiga => '滋贺县';
 
   @override
-  String get prefectureMie => '三重';
+  String get prefectureMie => '三重县';
 
   @override
-  String get prefectureWakayama => '和歌山';
+  String get prefectureWakayama => '和歌山县';
 
   @override
-  String get prefectureYamaguchi => '山口';
+  String get prefectureYamaguchi => '山口县';
 
   @override
-  String get prefectureEhime => '爱媛';
+  String get prefectureEhime => '爱媛县';
 
   @override
-  String get prefectureKagawa => '香川';
+  String get prefectureKagawa => '香川县';
 
   @override
-  String get prefectureTokushima => '德岛';
+  String get prefectureTokushima => '德岛县';
 
   @override
-  String get prefectureKochi => '高知';
+  String get prefectureKochi => '高知县';
 
   @override
-  String get prefectureFukushima => '福岛';
+  String get prefectureFukushima => '福岛县';
 
   @override
-  String get prefectureYamagata => '山形';
+  String get prefectureYamagata => '山形县';
 
   @override
-  String get prefectureIwate => '岩手';
+  String get prefectureIwate => '岩手县';
 
   @override
-  String get prefectureAkita => '秋田';
+  String get prefectureAkita => '秋田县';
 
   @override
-  String get prefectureAomori => '青森';
+  String get prefectureAomori => '青森县';
 
   @override
-  String get prefectureIshikawa => '石川';
+  String get prefectureIshikawa => '石川县';
 
   @override
-  String get prefectureFukui => '福井';
+  String get prefectureFukui => '福井县';
 
   @override
-  String get prefectureToyama => '富山';
+  String get prefectureToyama => '富山县';
 
   @override
-  String get prefectureYamanashi => '山梨';
+  String get prefectureYamanashi => '山梨县';
 
   @override
-  String get prefectureSaga => '佐贺';
+  String get prefectureSaga => '佐贺县';
 
   @override
-  String get prefectureNagasaki => '长崎';
+  String get prefectureNagasaki => '长崎县';
 
   @override
-  String get prefectureOita => '大分';
+  String get prefectureOita => '大分县';
 
   @override
-  String get prefectureMiyazaki => '宫崎';
+  String get prefectureMiyazaki => '宫崎县';
 
   @override
-  String get cityShibuya => '涩谷';
+  String get cityShibuya => '涩谷区';
 
   @override
-  String get cityShinjuku => '新宿';
+  String get cityShinjuku => '新宿区';
 
   @override
-  String get cityChiyoda => '千代田';
+  String get cityChiyoda => '千代田区';
 
   @override
-  String get cityMinato => '港口';
+  String get cityMinato => '港区';
 
   @override
-  String get citySetagaya => '世田谷';
+  String get citySetagaya => '世田谷区';
 
   @override
-  String get cityKita => '北';
+  String get cityKita => '北区';
 
   @override
-  String get cityChuo => '中央';
+  String get cityChuo => '中央区';
 
   @override
-  String get cityTennoji => '天王寺';
+  String get cityTennoji => '天王寺区';
 
   @override
-  String get cityShimogyo => '下京';
+  String get cityShimogyo => '下京区';
 
   @override
-  String get cityHigashiyama => '东山';
+  String get cityHigashiyama => '东山区';
 
   @override
-  String get citySakyo => '左京';
+  String get citySakyo => '左京区';
 
   @override
-  String get citySapporo => '札幌';
+  String get citySapporo => '札幌市';
 
   @override
-  String get cityHakodate => '函馆';
+  String get cityHakodate => '函馆市';
 
   @override
-  String get cityAsahikawa => '旭川';
+  String get cityAsahikawa => '旭川市';
 
   @override
-  String get cityHakata => '博多';
+  String get cityHakata => '博多区';
 
   @override
   String get cityTenjin => '天神';
 
   @override
-  String get cityNaka => '中';
+  String get cityNaka => '中区';
 
   @override
   String get wardShibuya => '涩谷区';
@@ -678,7 +678,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get areaShimokitazawa => '下北泽';
 
   @override
-  String get areaSangenjaya => '三茶';
+  String get areaSangenjaya => '三轩茶屋';
 
   @override
   String get areaUmeda => '梅田';
@@ -717,7 +717,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get areaKita => '北';
 
   @override
-  String get areaSusukino => '簇薇野';
+  String get areaSusukino => '薄野';
 
   @override
   String get areaHakataStation => '博多站周边';
@@ -733,4 +733,90 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get areaMinatoMirai => '港未来';
+
+  @override
+  String get chatbotWelcome => '你好 我是你的医疗助手。你可以对我说话或输入问题。今天我能帮你什么';
+
+  @override
+  String get medicalAssistant => '医疗助手';
+
+  @override
+  String get detailed => '详细';
+
+  @override
+  String get quick => '快速';
+
+  @override
+  String get responseType => '回复类型';
+
+  @override
+  String get quickMode => '快速模式';
+
+  @override
+  String get quickModeDesc => '快速简洁的回答';
+
+  @override
+  String get detailedMode => '详细模式';
+
+  @override
+  String get detailedModeDesc => '全面的医疗信息';
+
+  @override
+  String get quickModeActivated => '⚡ 快速模式已激活';
+
+  @override
+  String get detailedModeActivated => '📋 详细模式已激活';
+
+  @override
+  String get chatCleared => '✅ 聊天记录已清除';
+
+  @override
+  String get thinking => '正在思考...';
+
+  @override
+  String get overloaded => '服务目前过载。请稍后再试。';
+
+  @override
+  String get errorOccurred => '发生错误。请再试一次。';
+
+  @override
+  String get networkError => '网络错误。请检查您的连接。';
+
+  @override
+  String get speechNotAvailable => '语音识别不可用';
+
+  @override
+  String get micPermissionRequired => '语音输入需要麦克风权限';
+
+  @override
+  String get voiceInputError => '语音输入发生错误';
+
+  @override
+  String get processing => '明白了。正在处理。';
+
+  @override
+  String get listening => '正在听...';
+
+  @override
+  String get typeOrSpeak => '输入或说出您的症状';
+
+  @override
+  String get you => '你';
+
+  @override
+  String get assistant => '助手';
+
+  @override
+  String get findNearbyFacilities => '🏥 查找附近设施';
+
+  @override
+  String get noDepartmentDetected => '尚未推荐医疗部门。请先描述您的症状。';
+
+  @override
+  String get askAssistant => '询问AI助手';
+
+  @override
+  String searchingForService(String service) {
+    return '正在搜索$service...';
+  }
 }

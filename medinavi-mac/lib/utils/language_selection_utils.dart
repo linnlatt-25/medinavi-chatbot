@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
-import 'package:medinavi/l10n/app_localizations.dart';
-import 'package:medinavi/main.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:medinavi_mac/l10n/app_localizations.dart';
+import 'package:medinavi_mac/main.dart';
 
-void languageSelection(context) {
+void languageSelection(BuildContext context) {
   showDialog(
     context: context,
     builder: (context) {
@@ -12,7 +12,7 @@ void languageSelection(context) {
           mainAxisSize: MainAxisSize.min,
           children: [
             ListTile(
-              title: Text('English'),
+              title: const Text('English'),
               onTap: () {
                 Navigator.pop(context);
                 MyApp.setLocale(context, const Locale('en'));
@@ -20,19 +20,19 @@ void languageSelection(context) {
               },
             ),
             ListTile(
-              title: Text('日本語'),
+              title: const Text('Japanese'),
               onTap: () {
                 Navigator.pop(context);
                 MyApp.setLocale(context, const Locale('ja'));
-                _showSnackBar(context, '日本語が選択されています');
+                _showSnackBar(context, 'Japanese is selected');
               },
             ),
             ListTile(
-              title: Text('中文'),
+              title: const Text('Chinese'),
               onTap: () {
                 Navigator.pop(context);
                 MyApp.setLocale(context, const Locale('zh'));
-                _showSnackBar(context, '中文已选择');
+                _showSnackBar(context, 'Chinese is selected');
               },
             ),
           ],
@@ -42,7 +42,7 @@ void languageSelection(context) {
   );
 }
 
-void _showSnackBar(context, String message) {
+void _showSnackBar(BuildContext context, String message) {
   ScaffoldMessenger.of(context).showSnackBar(
     SnackBar(
       content: Center(child: Text(message)),
